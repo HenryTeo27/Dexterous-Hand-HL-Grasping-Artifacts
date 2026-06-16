@@ -1,0 +1,83 @@
+{
+  "extends": "../paper_v22/strict_eval.yaml",
+  "task_name": "paper_v4_contact_formation_v1",
+  "run": {
+    "num_trials": 1,
+    "seed": 23000
+  },
+  "logging": {
+    "sample_rate_hz": 5.0,
+    "save_raw_samples": true,
+    "save_video": false
+  },
+  "phase_durations_s": {
+    "settle": 0.60,
+    "pregrasp": 0.70,
+    "approach": 1.50,
+    "first_contact": 0.40,
+    "close": 1.40,
+    "stabilize": 1.00,
+    "lift": 0.10,
+    "hold": 1.00,
+    "verify": 0.10
+  },
+  "v4_contact_gate": {
+    "version": "paper-v4-contact-formation-v1",
+    "purpose": "Measure contact topology formation only; this is not a lift or long-hold success claim.",
+    "development_seed_file": "seeds/paper_v4_contact_dev_10.txt",
+    "held_out_claim_seed_file": "seeds/paper_v4_contact_claim_50.txt",
+    "allowed_post_lock_edits": [
+      "policy configs",
+      "pregrasp templates",
+      "contact policy timing and target commands"
+    ],
+    "forbidden_edits": [
+      "evaluator weakening",
+      "success criteria changes after lock without versioning",
+      "target qpos edits after reset",
+      "contact stabilizer",
+      "external object assist",
+      "direct/debug joint actuator policy interface",
+      "selected replay as policy-level success"
+    ]
+  },
+  "tasks": {
+    "paper_v4_contact_formation_v1": {
+      "module_goal": "contact_only",
+      "lift_height_threshold_m": 0.05,
+      "hold_duration_s": 1.0,
+      "hard_contact_force_n": 500.0,
+      "hard_target_force_n": 2500.0,
+      "max_episode_time_s": 7.25,
+      "strict_pure_physics": true,
+      "use_strict_metrics": true,
+      "allow_contact_stabilizer_success": false,
+      "max_contact_stabilizer_applied_s": 0.0,
+      "max_stabilizer_force_integral": 0.0,
+      "max_object_external_assist_force_integral": 0.0,
+      "max_held_without_target_tactile_s": 0.25,
+      "max_unsupported_floating_s": 0.05,
+      "strict_min_target_contacts": 1,
+      "strict_min_target_force_n": 0.0,
+      "contact_loss_tolerance_s": 0.25,
+      "slip_speed_threshold_mps": 0.45,
+      "drop_height_fraction": 0.45,
+      "contact_min_distinct_long_fingers": 2,
+      "contact_max_object_displacement_m": 0.035,
+      "max_pre_contact_displacement_m": 0.010,
+      "contact_require_opposing": true,
+      "contact_require_palm": false,
+      "contact_min_thumb_duration_s": 0.50,
+      "contact_min_opposing_duration_s": 0.50,
+      "contact_min_palm_plus_digits_duration_s": 0.0,
+      "contact_min_target_duration_s": 0.50,
+      "contact_require_final_target_contact": true,
+      "contact_require_final_support": false,
+      "contact_min_final_long_fingers": 1,
+      "contact_max_self_collision_count": 4000
+    }
+  },
+  "scoring": {
+    "pushaway_distance_m": 0.035
+  }
+}

@@ -1,0 +1,16 @@
+policy_name,object_name,n,strict_success,strict_success_rate,strict_success_ci95_low,strict_success_ci95_high,raw_lift_hold_success,support_checked_success,pure_physics_success,median_hold_s,mean_hold_s,q1_hold_s,q3_hold_s,max_hold_s,main_failure,main_failure_count
+final_hl_policy,phase3_bar,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,never_lifted,30
+final_hl_policy,phase3_can,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,never_lifted,30
+final_hl_policy,phase3_cube,30,0,0.0000,0.0000,0.1135,0,0,0,6.0160,6.0160,6.0160,6.0160,6.0160,object_slipped,30
+initial_pre_hl_policy,phase3_bar,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,no_opposing_contact,30
+initial_pre_hl_policy,phase3_can,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,never_lifted,30
+initial_pre_hl_policy,phase3_cube,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,never_lifted,30
+naive_approach_close_lift,phase3_bar,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,no_opposing_contact,30
+naive_approach_close_lift,phase3_can,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,pushed_object_away,30
+naive_approach_close_lift,phase3_cube,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,no_opposing_contact,30
+parameter_search_best_policy,phase3_bar,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,no_opposing_contact,30
+parameter_search_best_policy,phase3_can,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,pushed_object_away,30
+parameter_search_best_policy,phase3_cube,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,never_lifted,30
+random_public_action,phase3_bar,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,pushed_object_away,21
+random_public_action,phase3_can,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,pushed_object_away,22
+random_public_action,phase3_cube,30,0,0.0000,0.0000,0.1135,0,0,0,0.0000,0.0000,0.0000,0.0000,0.0000,pushed_object_away,19

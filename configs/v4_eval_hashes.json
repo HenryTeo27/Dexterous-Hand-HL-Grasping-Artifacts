@@ -1,0 +1,44 @@
+{
+  "lock_name": "paper_v4_contact_formation_v1",
+  "policy_configs_are_intentionally_not_locked": true,
+  "allowed_post_lock_edits": [
+    "configs/paper_v4/policies/*.yaml",
+    "new policy/pregrasp/contact-template configs that are explicitly reported"
+  ],
+  "targets": {
+    "model": "mjcf/hand.xml",
+    "paper_v22_strict_config_base": "configs/paper_v22/strict_eval.yaml",
+    "paper_v4_contact_eval": "configs/paper_v4/contact_formation_eval.yaml",
+    "paper_v4_policy_registry": "configs/paper_v4/policy_registry.yaml",
+    "paper_v4_dev_seeds": "seeds/paper_v4_contact_dev_10.txt",
+    "paper_v4_claim_seeds": "seeds/paper_v4_contact_claim_50.txt",
+    "strict_metrics": "python/hl_grasp/strict_metrics.py",
+    "eval_strict": "python/hl_grasp/eval_strict.py",
+    "scoring": "python/hl_grasp/scoring.py",
+    "failure_classifier": "python/hl_grasp/failure_classifier.py",
+    "env": "python/hl_grasp/env.py",
+    "objects": "python/hl_grasp/objects.py",
+    "registry": "python/hl_grasp/registry.py",
+    "v4_claim_checker": "hl-grasping-paper/scripts/check_v4_contact_claims.py",
+    "v4_report_summarizer": "hl-grasping-paper/scripts/summarize_v4_contact_runs.py",
+    "v4_lock_checker": "tools/check_paper_v4_lock.py"
+  },
+  "sha256": {
+    "model": "4cdc7920d9a262ad546c6814fa38f8ab3a5d878bde2e2990756b6cde925912e0",
+    "paper_v22_strict_config_base": "911a0b17ea37c32ff05b03fbdbd18e98e67a5d5e63e5cccee4211f8ff2e3beb2",
+    "paper_v4_contact_eval": "36c2980ca65ca048b927105351903508f2bf719a116937c6deff48285c01c206",
+    "paper_v4_policy_registry": "9ad548bbeaba77028e3ba60048d7af29de9ce384b2676daf251d95cbcac3acaf",
+    "paper_v4_dev_seeds": "37f3d7b3f87b7a7fd83f897a5ebceb9d244ece32374f375fa09ff2f2427e18aa",
+    "paper_v4_claim_seeds": "0c33b7be1a1131bbbdfb75672b715e61c3c8940a937b2c80a67dc727e675123f",
+    "strict_metrics": "0d159c7951e363321da003fbb552f82b42c890ac72733ac9e6d572c161dba0b0",
+    "eval_strict": "9863c227fc84380b36c4452219d6d6f0568408ca2217552cf16af99f079758c2",
+    "scoring": "ce9f724ad153cb71daee80a9a043e050472b1e7dddb867ac234a6275ee6349dd",
+    "failure_classifier": "b72a30dd645457f1c41dbf3973667808381707cd4eeb8d33150b7a4f286cae7b",
+    "env": "6628a696c9dcf1e6762c1126bdfeeb562b335a5b85b88a2176ed72a2d6cae098",
+    "objects": "e1508f34277f9d4698fa3d4ce03e04d7a4b2ecb96a5a6a36b5f5f7cada303a32",
+    "registry": "f3e044588ca8b038b37adcfcfaab282e47e493d3e530793cf5dc32b1ee204098",
+    "v4_claim_checker": "7ed669be483fcacda96a9166997b6e7ad86761db7f7896b28ab05ccfa3eabce7",
+    "v4_report_summarizer": "04c2e02e89502a160a425f0569dc35e441bf6750ef8b2020afcad9a7976538ec",
+    "v4_lock_checker": "e0b7d215ba850337434c76f8ad95fe0b043176c529db48d1c5481f172fc14aa3"
+  }
+}

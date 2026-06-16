@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "From False Positives to Failure Topologies: Heuristic Learning for Auditable Dexterous Grasping Development"
+message: "If you use these artifacts, please cite the accompanying paper."
+type: dataset
+authors:
+  - family-names: Teo
+    given-names: Ee Hern
+affiliation: Tianjin University
+repository-code: "https://github.com/HenryTeo27/Dexterous-Hand-HL-Grasping-Artifacts"
+date-released: 2026-06-16
+license: MIT
+

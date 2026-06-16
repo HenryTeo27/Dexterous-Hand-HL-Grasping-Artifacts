@@ -1,0 +1,9 @@
+﻿configs/paper_v22/strict_eval.yaml
+configs/paper_v22/eval_hashes.json
+configs/paper_v4/contact_formation_eval.yaml
+configs/paper_v4/eval_hashes.json
+seeds/paper_v22_50.txt
+seeds/paper_v4_contact_claim_50.txt
+tools/check_eval_lock.py
+tools/check_no_forbidden_diff.py
+tools/check_paper_v4_lock.py

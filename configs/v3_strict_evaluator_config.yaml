@@ -1,0 +1,96 @@
+{
+  "extends": "../hl_grasp/default.yaml",
+  "task_name": "paper_v22_strict_lift_hold",
+  "run": {
+    "num_trials": 1,
+    "seed": 22000
+  },
+  "logging": {
+    "sample_rate_hz": 5.0,
+    "save_raw_samples": true,
+    "save_video": false
+  },
+  "environment": {
+    "single_target_scene": true,
+    "hide_non_target_objects": true,
+    "disable_non_target_contacts": true
+  },
+  "objects": {
+    "phase3_cube": {
+      "object_type": "cube",
+      "initial_pos": [0.080, -0.044, -0.047],
+      "size": [0.018, 0.018, 0.018],
+      "mass_kg": 0.12,
+      "random_position_radius_m": 0.0,
+      "friction": [3.0, 0.362, 0.060],
+      "contact_margin": 0.0015
+    },
+    "phase3_can": {
+      "object_type": "large_cylinder",
+      "initial_pos": [0.080, -0.044, -0.010],
+      "size": [0.018, 0.055],
+      "mass_kg": 0.18,
+      "random_position_radius_m": 0.0
+    },
+    "phase3_bar": {
+      "object_type": "bar",
+      "initial_pos": [0.080, -0.044, -0.053],
+      "size": [0.042, 0.012, 0.012],
+      "mass_kg": 0.12,
+      "random_position_radius_m": 0.0
+    }
+  },
+  "contact_stabilizer": {
+    "enabled": false,
+    "mode": "strict_disabled"
+  },
+  "tasks": {
+    "paper_v22_strict_lift_hold": {
+      "lift_height_threshold_m": 0.05,
+      "hold_duration_s": 15.0,
+      "hard_contact_force_n": 120.0,
+      "max_episode_time_s": 22.5,
+      "strict_pure_physics": true,
+      "use_strict_metrics": true,
+      "allow_contact_stabilizer_success": false,
+      "max_contact_stabilizer_applied_s": 0.0,
+      "max_stabilizer_force_integral": 0.0,
+      "max_object_external_assist_force_integral": 0.0,
+      "max_held_without_target_tactile_s": 0.25,
+      "max_unsupported_floating_s": 0.05,
+      "strict_min_target_contacts": 1,
+      "strict_min_target_force_n": 0.0,
+      "contact_loss_tolerance_s": 0.25,
+      "slip_speed_threshold_mps": 0.45,
+      "drop_height_fraction": 0.45
+    }
+  },
+  "hash_lock": {
+    "targets": {
+      "model": "mjcf/hand.xml",
+      "strict_config": "configs/paper_v22/strict_eval.yaml",
+      "policy_registry": "configs/paper_v22/policy_registry.yaml",
+      "policy_naive": "configs/paper_v22/policies/naive_approach_close_lift.yaml",
+      "policy_initial_pre_hl": "configs/paper_v22/policies/initial_pre_hl_policy.yaml",
+      "policy_parameter_search_best": "configs/paper_v22/policies/parameter_search_best_policy.yaml",
+      "policy_final_default": "configs/paper_v22/policies/final_hl_default.yaml",
+      "strict_metrics": "python/hl_grasp/strict_metrics.py",
+      "eval_strict": "python/hl_grasp/eval_strict.py",
+      "baseline_report": "python/hl_grasp/baseline_report.py",
+      "metric_ablation": "python/hl_grasp/metric_ablation.py",
+      "stabilizer_audit": "python/hl_grasp/stabilizer_audit.py",
+      "metric_definition_writer": "python/hl_grasp/write_metric_definitions.py",
+      "strict_metric_tests": "python/hl_grasp/strict_metrics_tests.py",
+      "forbidden_diff_check": "tools/check_no_forbidden_diff.py",
+      "scoring": "python/hl_grasp/scoring.py",
+      "env": "python/hl_grasp/env.py",
+      "objects": "python/hl_grasp/objects.py",
+      "registry": "python/hl_grasp/registry.py",
+      "smoke_seeds": "seeds/paper_v22_smoke.txt",
+      "seeds_30": "seeds/paper_v22_30.txt",
+      "seeds_50": "seeds/paper_v22_50.txt",
+      "search_train_seeds": "seeds/paper_v22_search_train.txt",
+      "robustness_seeds": "seeds/paper_v22_robustness_50.txt"
+    }
+  }
+}
