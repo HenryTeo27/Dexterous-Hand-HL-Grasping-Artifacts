@@ -10,6 +10,7 @@ It is a clean public artifact repository for readers and reviewers. It is **not*
 
 - PDF: [`paper/paper_v4_3.pdf`](paper/paper_v4_3.pdf)
 - Citation: [`paper/citation.bib`](paper/citation.bib)
+- Zenodo: https://doi.org/10.5281/zenodo.20729635
 
 ## What This Repository Supports
 
