@@ -62,6 +62,18 @@ Claim check passed.
 
 The V4 result is **contact-only** and **single object family**. It is not a long-hold grasping result.
 
+## Visual Evidence
+
+These images are qualitative aids for understanding the simulator, the historical false-positive audit, and the V4 contact-only pilot. They are not numerical claim sources.
+
+| System overview | Historical development trace |
+|---|---|
+| ![System overview](figures/system_overview.png) | ![Historical development trace](figures/historical_development_trace.png) |
+
+| False-positive audit | V4 contact before/after |
+|---|---|
+| ![False-positive audit](figures/false_positive_audit.png) | ![V3/V4 before and after](figures/v3_v4_before_after.png) |
+
 ## Repository Structure
 
 ```text
